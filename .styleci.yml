@@ -1,0 +1,9 @@
+preset: recommended
+
+disabled:
+  - no_unused_imports
+
+finder:
+  not-name:
+    - "*.blade.php"
+
