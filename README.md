@@ -2,13 +2,20 @@
 
 > **Read-only archive of released versions of huseyinfiliz/awards.** Not for installation: use [Packagist](https://packagist.org/packages/huseyinfiliz/awards) or the [upstream repository](https://github.com/huseyinfiliz/awards).
 
-**0** versions archived · Latest: [`2.1.3`](https://github.com/flarchive/huseyinfiliz-awards/tree/archive/v2.1.3) · License: `MIT` · Flarum: `^2.1`
+**8** versions archived · Latest: [`2.1.3`](https://github.com/flarchive/huseyinfiliz-awards/tree/archive/v2.1.3) · License: `MIT` · Flarum: `^2.1`
 
 ## Archived Versions
 
 | Version | Released | Flarum | Source |
 |---|---|---|---|
-| — | — | — | — |
+| `1.0` | 2026-01-19 | `^1.8.0` | [Browse](https://github.com/flarchive/huseyinfiliz-awards/tree/archive/v1.0) |
+| `1.1` | 2026-01-20 | `^1.8.0` | [Browse](https://github.com/flarchive/huseyinfiliz-awards/tree/archive/v1.1) |
+| `2.0.0` | 2026-10-01 | `^2.0.0-beta` | [Browse](https://github.com/flarchive/huseyinfiliz-awards/tree/archive/v2.0.0) |
+| `2.0.0-beta.1` | 2026-03-10 | `^2.0.0-beta` | [Browse](https://github.com/flarchive/huseyinfiliz-awards/tree/archive/v2.0.0-beta.1) |
+| `2.0.0-beta.2` | 2026-03-13 | `^2.0.0-beta` | [Browse](https://github.com/flarchive/huseyinfiliz-awards/tree/archive/v2.0.0-beta.2) |
+| `2.0.1` | 2026-11-18 | `^2.0.0-beta` | [Browse](https://github.com/flarchive/huseyinfiliz-awards/tree/archive/v2.0.1) |
+| `2.1.0` | 2026-12-28 | `^2.1` | [Browse](https://github.com/flarchive/huseyinfiliz-awards/tree/archive/v2.1.0) |
+| `2.1.3` | 2027-01-02 | `^2.1` | [Browse](https://github.com/flarchive/huseyinfiliz-awards/tree/archive/v2.1.3) |
 
 Catalog entry: [packages/huseyinfiliz-awards.json](https://github.com/flarchive/archive-index/blob/main/packages/huseyinfiliz-awards.json)
 
